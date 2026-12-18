@@ -1,6 +1,6 @@
 {
   "name": "openenlink",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Connect to Enlink VPN gateways through a local SOCKS5 and HTTP proxy.",
   "license": "AGPL-3.0-or-later",
