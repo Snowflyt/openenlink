@@ -35,7 +35,7 @@ macOS 会拦截浏览器下载的文件，清掉隔离标记后才能运行：
 xattr -d com.apple.quarantine openenlink
 ```
 
-精简 Linux 容器镜像缺少运行时依赖库。Debian 和 Ubuntu 需安装 `libatomic1`，Alpine 需安装 `libstdc++`，Alpine x64 还需安装 `libatomic`。
+Linux `gnu` 版本需要 glibc 2.34 及以上，如 Ubuntu 22.04、Debian 12 或 RHEL 9。精简 Linux 容器镜像缺少运行时依赖库。Debian 和 Ubuntu 需安装 `libatomic1`，Alpine 需安装 `libstdc++`，Alpine x64 还需安装 `libatomic`。
 
 Intel Mac [从源码运行](docs/building.md)。
 

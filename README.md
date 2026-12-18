@@ -35,7 +35,7 @@ macOS blocks a file downloaded through a browser until its quarantine flag is cl
 xattr -d com.apple.quarantine openenlink
 ```
 
-Slim Linux container images omit required shared libraries. Install `libatomic1` on Debian and Ubuntu. On Alpine, install `libstdc++`, plus `libatomic` on x64.
+The Linux `gnu` files require glibc 2.34 or newer, such as Ubuntu 22.04, Debian 12 or RHEL 9. Slim Linux container images omit required shared libraries. Install `libatomic1` on Debian and Ubuntu. On Alpine, install `libstdc++`, plus `libatomic` on x64.
 
 Intel Macs [run from source](docs/building.md).
 
