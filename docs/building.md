@@ -58,7 +58,7 @@ The build writes `dist/openenlink`, or `dist/openenlink.exe` on Windows, for the
 
 It strips the types from `src` with ts-blank-space, which leaves the JavaScript line for line as written. The executable carries that code, the runtime dependencies and `tcpip.wasm` in its virtual file system, and runs them from there without unpacking.
 
-The virtual file system needs Node.js 27.0.0-alpha.0.1.1 or newer. With an older Node.js, the build downloads that release from [nodejs.org](https://nodejs.org/) into `dist` and builds with it. Node.js 27 has no build for Intel Macs, so they run from source.
+The build uses the virtual file system of Node.js 27.0.0-alpha.0.4.0 or newer. With an older Node.js, the build downloads that release from [nodejs.org](https://nodejs.org/) into `dist` and builds with it. Node.js 27 has no build for Intel Macs, so they run from source.
 
 On macOS the build signs the executable ad hoc. On Windows it replaces the Node.js icon in the executable with `assets/icon.ico`.
 
